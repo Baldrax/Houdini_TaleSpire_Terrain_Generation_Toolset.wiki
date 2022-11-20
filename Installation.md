@@ -16,20 +16,36 @@
 - Unzip the file and put the directory wherever you want, I like to remove the version info and put it in
 `Documents\TaleSpire\Houdini_TaleSpire_Terrain_Generation_Toolset`
 
-![image](https://user-images.githubusercontent.com/100365731/201616837-50f34c5b-1204-4390-bb22-8b54c6713a6e.png)
+    ![image](https://user-images.githubusercontent.com/100365731/202895638-22e0e92f-b662-43fc-8377-bae28baa4d7e.png)
 
-- In your Houdini19.x directory, usually located in `Documents\Houdini19.0` create a `packages\` directory and
-inside that directory create a file called `HTTGT.json`. Copy the following code block in to the contents of the file
-but replace the path with where you installed the toolset, make sure it points to the `packages` directory:
-`..\Documents\Houdini19.0\packages\HTTGT.json`
-```
-{
-    "package_path": "D:/Users/<username>/Documents/TaleSpire/Houdini_Terrain_Generation_Toolset/packages"
-}
-```
-:warning: **If you copy and paste the path swap the backslashes "\\" with forward slashes "/"**
+- In your Houdini19.x directory, usually located in `Documents\Houdini19.x` create a `packages\` directory and
+inside that directory create a file called `HTTGT.json`.
+
+    ![image](https://user-images.githubusercontent.com/100365731/202895790-a59a1216-097c-4b36-9683-1ba395b91650.png)
+
+- Copy the following code block in to the contents of the file but replace the path with the full path to where you installed the toolset, make sure it points to the `packages` directory inside the toolset path.
+
+    ```
+    {
+        "package_path": "D:/Users/<username>/Documents/TaleSpire/Houdini_TaleSpire_Terrain_Generation_Toolset/packages"
+    }
+    ```
+    :warning: **If you copy and paste the path swap the backslashes "\\" with forward slashes "/"**
+
 - Launch Houdini and you should be able to create a `TaleSpire_Terrain` node in the `/obj` network editor.
-If you can't, something went wrong, check all the steps.
-- After placing the `TaleSpire_Terrain` node, go to the settings tab on that node and set the `talespire_directory`
+If you can't, something went wrong, check all the steps.  
+1. Mouse over the blank pane labeled Objects and hit Tab.
+2. Start typing "talespire" in the search field of the TAB Menu.
+3. Select the "TaleSpire Terrain" Node.
+4. Place it in the Object network.
+
+    ![image](https://user-images.githubusercontent.com/100365731/202896821-b14fdda6-39de-4ff9-bf80-ea34367f87fe.png)
+
+
+- After placing the `TaleSpire_Terrain` node, go to the settings tab on that node and set the `talespire_directory` 
 parameter to be the location of your TaleSpire install. This setting should persist for new scenes and nodes.
+
+    
+![image](https://user-images.githubusercontent.com/100365731/202897645-a3818a27-3501-4021-9b10-bf3ee45be612.png)
+
 - Create amazing Terrains and share your work!
