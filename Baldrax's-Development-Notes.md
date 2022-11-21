@@ -34,6 +34,12 @@ The existing TaleSpire Object node could do for some extra features and further 
 - [ ] Support layers of tiles, for overlapping 2 tilesets over each other for certain effects.
 - [ ] Support props in tiles or even tiles made entirely of props. I'm not sure how the later would work but but the former is possible.
 
+### Other Items
+- [ ] Add clustering/piling of props, like piles of leaves and mounds of dirt.
+- [ ] Add prop debris, like leaves dropped around a tree.
+- [ ] Prop/Tile Cleanup. Automatic removal of props or tiles that would not be visible.
+- [ ] Biome Import/Export system or file format.
+
 ## Long Term Goals
 Some of these are closer than others to being worked on, but rely on some of the current development to be finished first.
 - Roads
@@ -41,6 +47,7 @@ Some of these are closer than others to being worked on, but rely on some of the
 - Procedural building placement for cities and towns
 - Farms
 - Dungeons
+- Houdini Shelf Tools for a better user experience.
 
 ## Ponderings of a Stand-Alone tool.
 If I were to create a stand-alone version of this tool it would have to be a web-based submission and would likely need to be monetized in some way. It would still rely on Houdini running on a server as a service so there would be server fees and software licensing costs.
