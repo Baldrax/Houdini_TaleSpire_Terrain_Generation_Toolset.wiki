@@ -1,5 +1,3 @@
-# Toolset Installation
-
 ## Houdini
 - Download the latest version of Houdini here: https://www.sidefx.com/download/
   - You will have to create or log in to an account
