@@ -1,6 +1,10 @@
+# HTTGT Wiki
 Welcome to the Houdini_TaleSpire_Terrain_Generation_Toolset wiki!
 
-Hey look, its a wiki!
-This looks like it might be handy.  I'll try to start building this out.
+There isn't much here yet but it is growing.
 
---Baldrax
+
+### Topics
+- Installation
+  - [Houdini and Toolset Installation](https://github.com/Baldrax/Houdini_TaleSpire_Terrain_Generation_Toolset/wiki/Installation)
+  - [Multi-Paste Mod Installation](https://github.com/Baldrax/Houdini_TaleSpire_Terrain_Generation_Toolset/wiki/Multi-Paste-Feature)
