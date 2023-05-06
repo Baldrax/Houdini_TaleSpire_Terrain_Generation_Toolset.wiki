@@ -10,20 +10,17 @@ Using Thunderstore makes the process of installing and managing mods extremely e
 * Use the Default profile or create a new one if you want multiple mod setups, then click "Select Profile".
 
 ### Installing Mods
-* Under the "MODS" section of the menu select "Online"
-* Go to `CustomAssetsLibraryPluginIntegratedExtension` click "Download" and "Download with dependencies"
-* Do the same for the following Plugins:
-  * `RadialUIPlugin`
-  * `ChatService` _* Not required but makes for a smoother experience_
+* Under the left side menu select "Get Mods"
+* Search for `MultiPasteSlabsPlugin` select it and click "Download" and "Download with dependencies"
 
-When you are done you should have at least 7 installed mods when you click on the "Installed" category, it should look something like this:
-![image](https://user-images.githubusercontent.com/100365731/201509559-016833be-4420-4785-904a-2f4fe6031b7c.png)
+When you are done you should have at least 3 installed mods when you click on the "My Mods" category, it should look something like this:
+![image](https://user-images.githubusercontent.com/100365731/236620756-1a150e88-ad76-4f35-930e-1e69689717ec.png)
 
 ## Usage
-You can now launch TaleSpire modded by clicking the "Start Modded" option.
+You can now launch TaleSpire modded by clicking the "Modded" option.
 TaleSpire will launch along with a log window, at the welcome screen you should see that mods are in use, you should see a minimum of the ones shown here:
 
-![image](https://user-images.githubusercontent.com/100365731/201509744-76114f05-766d-4a19-bda7-5df04fabcd5b.png)
+![image](https://user-images.githubusercontent.com/100365731/236620817-984d3be9-2cae-41dd-985e-979c5dc3eabb.png)
 
 If you don't see them you will have to look through the log and see if there is anything highlighted in Red and re-check the installation procedure.
 
@@ -34,6 +31,8 @@ In Houdini on your TaleSpire Terrain node click "Multi Copy Slabs (requires mods
 
 For large maps with a lot of slabs this may take a while, if you get a message pop up that warns that you have exceeded the 30k slab limit you must select a smaller slab size and try again.
 
-Now switch back to TaleSpire and press `LeftCtrl+S`. Your map should start pasting in to TaleSpire.
+Now switch back to TaleSpire and press `LeftCtrl+B`. Your map should start pasting in to TaleSpire.
 
 :warning:**TaleSpire might get very sluggish while pasting, try not to move your camera while it is working, you can check the log window to see when it finishes, the log will stop scrolling messages when it is done, then it is safe to move your camera again.**
+
+This replaces a previous mod CALPIE, if you are already using CALPIE you do not need to install the Multi Paste Plugin, the keybind for CALPIE is `LeftCtrl+S`
