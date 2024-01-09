@@ -1,3 +1,6 @@
+#### These Instructions are available in a YouTube Tutorial
+[<img src="https://user-images.githubusercontent.com/100365731/295204108-77d236e7-9074-46d8-a26e-5568ffa5fca2.png">](https://youtu.be/oD1RVZ7TY0M)
+
 ## Houdini
 - Download the latest version of Houdini here: https://www.sidefx.com/download/
   - You will have to create or log in to an account
