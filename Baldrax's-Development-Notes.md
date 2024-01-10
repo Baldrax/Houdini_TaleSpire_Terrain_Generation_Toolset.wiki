@@ -9,30 +9,31 @@ I'm often asked if I will ever make a stand-alone version of the tools, but that
 ### Water Tile Support
 With the addition of water tiles this opens up the ability to make pools and streams that are not all at one level and also creates some challenges. The system currently only creates a "shell" of terrain tiles, we now have to have ground tiles as well as a water level and fill in the difference of those with a volume of water tiles.
 - [x] Make an option to turn off random rotation of tiles, the water tiles don't look nice if they aren't all facing the same direction.
-- [ ] Develop a way to represent the varying water level that is easy to use.
-- [ ] Create a secondary tile generation step to process the water areas.
-- [ ] Add tiles underneath the water surface down to the ground.
+- [x] Develop a way to represent the varying water level that is easy to use.
+- [x] Create a secondary tile generation step to process the water areas.
+- [x] Add tiles underneath the water surface down to the ground.
 - [ ] Add an option when scattering to limit the height of scattered object to the water level. This would be for things submerged in the water that you
 do not want poking out of the surface, like seaweed, or swimming fish.
 
 ### TaleSpire Copy Node (working title)
 I want to create a node that allows precise placement of Props to compliment the TaleSpire_Scatter node.
 This would allow the creation of things like fences, rows of crops/trees, cobblestones for roads. Anything you don't just want placed at random.
-- [ ] Import points and place an "Object Set" on them.
-- [ ] Allow user defined rotation along with random.
+- [x] Import points and place an "Object Set" on them.
+- [x] Allow user defined rotation along with random.
 - [ ] Allow exporting a slab directly from the node.
 
 ### TaleSpire Object Enhancements
 The existing TaleSpire Object node could do for some extra features and further integration with other nodes in the system.
-- [ ] Allow exporting a slab directly from the node. Why? You could potentially use this to import a slab consisting of props, rotate it to any angle (limited by 15 degree increments) then export it right back out.
-- [ ] Support tiles downstream, the system will currently send tiles through but they are not handled correctly. Objects with tiles will have to be limited to 90 degree rotations.
+- [x] Allow exporting a slab directly from the node. Why? You could potentially use this to import a slab consisting of props, rotate it to any angle (limited by 15 degree increments) then export it right back out.
+- [x] Support tiles downstream, the system will currently send tiles through but they are not handled correctly. Objects with tiles will have to be limited to 90 degree rotations.
 - [ ] Create a way to hand place TS Objects in a terrain project.
 
 ### Tiler Enhancements
-- [ ] Make an option for certain masks and biomes to split up tile generation. Currently all the tiles in the entire terrain are processed from 1x1 tiles to 2x2 tiles without any regards to biome boundaries or other potential features.
+- [x] Make an option for certain masks and biomes to split up tile generation. Currently all the tiles in the entire terrain are processed from 1x1 tiles to 2x2 tiles without any regards to biome boundaries or other potential features.
 - [ ] Support other sizes of tiles, 1x2.
-- [ ] Support layers of tiles, for overlapping 2 tilesets over each other for certain effects.
-- [ ] Support props in tiles or even tiles made entirely of props. I'm not sure how the later would work but but the former is possible.
+- [ ] Support layers of tiles, for overlapping 2 tilesets over each other for certain effects. (This can be done, but solution is not ideal)
+- [x] Support props in tiles.
+- [ ] Support tiles made entirely of props. I'm not sure how this would work yet.
 
 ### Other Items
 - [ ] Add clustering/piling of props, like piles of leaves and mounds of dirt.
