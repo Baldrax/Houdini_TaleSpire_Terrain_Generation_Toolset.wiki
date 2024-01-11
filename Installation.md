@@ -20,6 +20,7 @@
 
 - In your Houdini19.x directory, usually located in `Documents\Houdini19.x` create a `packages\` directory and
 inside that directory create a file called `HTTGT.json`.
+  - :warning: On MacOS this directory is `~/Library/Preferences/houdini/19.x`
 
     ![image](https://user-images.githubusercontent.com/100365731/202895790-a59a1216-097c-4b36-9683-1ba395b91650.png)
 
@@ -44,7 +45,7 @@ If you can't, something went wrong, check all the steps.
 
 - After placing the `TaleSpire_Terrain` node, go to the settings tab on that node and set the `talespire_directory` 
 parameter to be the location of your TaleSpire install. This setting should persist for new scenes and nodes.
-
+  - :warning: On MacOS this directory was here `~/Library/Application Support/Steam/steamapps/common/TaleSpire/TaleSpire.app/Contents/Resources`
     
 ![image](https://user-images.githubusercontent.com/100365731/202897645-a3818a27-3501-4021-9b10-bf3ee45be612.png)
 
