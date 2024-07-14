@@ -4,7 +4,7 @@ Work in Progress Node reference
 * TaleSpire_Terrain
 * TaleSpire_Object
 * TaleSpire_Biome
-* TaleSpire_Cavern_Helper
+* [[TaleSpire_Cavern_Helper]]
 
 ## Geometry Nodes
 * TaleSpire_Copy
