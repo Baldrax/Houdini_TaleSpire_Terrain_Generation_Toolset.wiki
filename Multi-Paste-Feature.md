@@ -34,5 +34,3 @@ For large maps with a lot of slabs this may take a while, if you get a message p
 Now switch back to TaleSpire and press `LeftCtrl+B`. Your map should start pasting in to TaleSpire.
 
 :warning:**TaleSpire might get very sluggish while pasting, try not to move your camera while it is working, you can check the log window to see when it finishes, the log will stop scrolling messages when it is done, then it is safe to move your camera again.**
-
-This replaces a previous mod CALPIE, if you are already using CALPIE you do not need to install the Multi Paste Plugin, the keybind for CALPIE is `LeftCtrl+S`
