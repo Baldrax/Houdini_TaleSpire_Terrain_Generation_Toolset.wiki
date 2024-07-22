@@ -14,6 +14,7 @@ I've been thinking of ways to make biomes a little easier to deal with, especial
 - dirt
 - rocky
 - wetland (near or close to the water plane)
+- dry
 
 
 ### TaleSpire Object Enhancements
