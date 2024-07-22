@@ -6,40 +6,34 @@ I'm often asked if I will ever make a stand-alone version of the tools, but that
 
 ## Current Development
 
-### Water Tile Support
-With the addition of water tiles this opens up the ability to make pools and streams that are not all at one level and also creates some challenges. The system currently only creates a "shell" of terrain tiles, we now have to have ground tiles as well as a water level and fill in the difference of those with a volume of water tiles.
-- [x] Make an option to turn off random rotation of tiles, the water tiles don't look nice if they aren't all facing the same direction.
-- [x] Develop a way to represent the varying water level that is easy to use.
-- [x] Create a secondary tile generation step to process the water areas.
-- [x] Add tiles underneath the water surface down to the ground.
-- [ ] Add an option when scattering to limit the height of scattered object to the water level. This would be for things submerged in the water that you
-do not want poking out of the surface, like seaweed, or swimming fish.
+### Biome Features
+I've been thinking of ways to make biomes a little easier to deal with, especially when using multiple biomes. While playing Valheim it gave me an idea. They basically have features, essentially masks, that are shared between biomes. So if there are Trees in a location in one biome, when another biome boarders it, there are trees in that same place. So I'm going to start building out a set of "Standard Biome Features" that can be used internally with the biomes. These features would be something like this:
+- tall_vegetation (trees)
+- low_vegetation (shrubs/bushes)
+- ground_cover (grasses/filler)
+- dirt
+- rocky
+- wetland (near or close to the water plane)
 
-### TaleSpire Copy Node (working title)
-I want to create a node that allows precise placement of Props to compliment the TaleSpire_Scatter node.
-This would allow the creation of things like fences, rows of crops/trees, cobblestones for roads. Anything you don't just want placed at random.
-- [x] Import points and place an "Object Set" on them.
-- [x] Allow user defined rotation along with random.
-- [ ] Allow exporting a slab directly from the node.
 
 ### TaleSpire Object Enhancements
 The existing TaleSpire Object node could do for some extra features and further integration with other nodes in the system.
-- [x] Allow exporting a slab directly from the node. Why? You could potentially use this to import a slab consisting of props, rotate it to any angle (limited by 15 degree increments) then export it right back out.
-- [x] Support tiles downstream, the system will currently send tiles through but they are not handled correctly. Objects with tiles will have to be limited to 90 degree rotations.
 - [ ] Create a way to hand place TS Objects in a terrain project.
 
 ### Tiler Enhancements
 - [x] Make an option for certain masks and biomes to split up tile generation. Currently all the tiles in the entire terrain are processed from 1x1 tiles to 2x2 tiles without any regards to biome boundaries or other potential features.
-- [ ] Support other sizes of tiles, 1x2.
+- [ ] ~Support other sizes of tiles, 1x2.~ I think this will be more trouble than it is worth.
 - [ ] Support layers of tiles, for overlapping 2 tilesets over each other for certain effects. (This can be done, but solution is not ideal)
 - [x] Support props in tiles.
-- [ ] Support tiles made entirely of props. I'm not sure how this would work yet.
+- [ ] ~Support tiles made entirely of props. I'm not sure how this would work yet.~ There are better ways to do this.
 
 ### Other Items
 - [ ] Add clustering/piling of props, like piles of leaves and mounds of dirt.
 - [ ] Add prop debris, like leaves dropped around a tree.
 - [ ] Prop/Tile Cleanup. Automatic removal of props or tiles that would not be visible.
 - [ ] Biome Import/Export system or file format.
+- [ ] Add an option when scattering to limit the height of scattered object to the water level. This would be for things submerged in the water that you do not want poking out of the surface, like seaweed, or swimming fish.
+- [ ] Allow exporting a slab directly from the node.
 
 ## Long Term Goals
 Some of these are closer than others to being worked on, but rely on some of the current development to be finished first.
