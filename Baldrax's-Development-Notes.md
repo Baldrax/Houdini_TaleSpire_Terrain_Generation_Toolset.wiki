@@ -8,12 +8,14 @@ I'm often asked if I will ever make a stand-alone version of the tools, but that
 
 ### Biome Features
 I've been thinking of ways to make biomes a little easier to deal with, especially when using multiple biomes. While playing Valheim it gave me an idea. They basically have features, essentially masks, that are shared between biomes. So if there are Trees in a location in one biome, when another biome boarders it, there are trees in that same place. So I'm going to start building out a set of "Standard Biome Features" that can be used internally with the biomes. These features would be something like this:
-- tall_vegetation (trees)
-- low_vegetation (shrubs/bushes)
-- ground_cover (grasses/filler)
+- tall_vegetation 1 2 3 (trees)
+- low_vegetation 1 2 3 (shrubs/bushes)
+- ground_cover 1 2 3 (grasses/filler)
 - dirt
 - rocky
 - wetland (near or close to the water plane)
+- shallows
+- shore
 - dry
 
 
