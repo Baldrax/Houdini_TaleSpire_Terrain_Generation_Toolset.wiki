@@ -11,29 +11,27 @@
     - "Automatically install SideFX Labs"
 - Launch Houdini, so it creates the proper working folders then close it.
 
-## Toolset 
+## New Toolset Installations
 - Download the latest release of this tool here: https://github.com/Baldrax/Houdini_TaleSpire_Terrain_Generation_Toolset/releases You will likely want the "Source Code (zip)" option for Windows.
-- Unzip the file and put the directory wherever you want, I like to remove the version info and put it in
+- Unzip the file in one of two ways:
+  1. Unzip it in your download directory and the installer can move it to a new location.
+  2. Unzip the toolset and move it to the location you want to be, I like to remove the version info and put it in
 `Documents\TaleSpire\Houdini_TaleSpire_Terrain_Generation_Toolset`
+- Launch Houdini
+  1. Select File->Run Script...
+  2. Drag the `install.cmd` file from the unzipped toolset into the "Script" field of the "Run Command" dialog in Houdini.
+  3. Click the "Run" button.
 
-    ![image](https://user-images.githubusercontent.com/100365731/202895638-22e0e92f-b662-43fc-8377-bae28baa4d7e.png)
+    ![image](https://github.com/user-attachments/assets/6d2eacd7-fd33-42ac-9130-dce26958535b)
 
-- In your Houdini19.x directory, usually located in `Documents\Houdini19.x` create a `packages\` directory and
-inside that directory create a file called `HTTGT.json`.
-  - :warning: On MacOS this directory is `~/Library/Preferences/houdini/19.x`
+- You should now see a "New Install" dialog.
+  1. If you unzipped the toolset in your downloads directory you can edit the location where you want the toolset installed, or just click "Okay" to accept its default location which will be inside your Documents folder under TaleSpire.
+  2. If you unzipped the toolset into the location you want it to run from, check the "Install in Place" toggle, then click "Okay"
 
-    ![image](https://user-images.githubusercontent.com/100365731/202895790-a59a1216-097c-4b36-9683-1ba395b91650.png)
+    ![image](https://github.com/user-attachments/assets/e6ad5fea-b24c-4fd6-9b99-7c49111eda29)
 
-- Copy the following code block in to the contents of the file but replace the path with the full path to where you installed the toolset, make sure it points to the `packages` directory inside the toolset path.
-
-    ```
-    {
-        "package_path": "D:/Users/<username>/Documents/TaleSpire/Houdini_TaleSpire_Terrain_Generation_Toolset/packages"
-    }
-    ```
-    :warning: **If you copy and paste the path swap the backslashes "\\" with forward slashes "/"**
-
-- Launch Houdini and you should be able to create a `TaleSpire_Terrain` node in the `/obj` network editor.
+- Close Houdini and Relaunch it.
+- You should be able to create a `TaleSpire_Terrain` node in the `/obj` network editor.
 If you can't, something went wrong, check all the steps.  
 1. Mouse over the blank pane labeled Objects and hit Tab.
 2. Start typing "talespire" in the search field of the TAB Menu.
@@ -50,3 +48,20 @@ parameter to be the location of your TaleSpire install. This setting should pers
 ![image](https://user-images.githubusercontent.com/100365731/202897645-a3818a27-3501-4021-9b10-bf3ee45be612.png)
 
 - Create amazing Terrains and share your work!
+
+## Updating the Toolset
+
+Since version 0.25.0 of the toolset, updates are as simple as using the the "TaleSpire" menu at the top toolbar and selecting "Check for Updates".
+
+![image](https://github.com/user-attachments/assets/78bda585-f632-49dd-97ea-1dd7490d05ca)
+
+You can pick from a few Branch options:
+- Current Release - Recommended
+- Older Release
+  - Allows you to select from the last 10 releases, in case a new release caused an issue.
+- Other Branches
+  - If there are other branches available on GitHub, like "dev" or perhaps an experimental branch, they will show up on the list.
+  - Use these at your own risk, their may be bugs or incomplete features.
+
+    ![image](https://github.com/user-attachments/assets/88a4d5ba-a324-4405-878a-6f3659d94951)
+
