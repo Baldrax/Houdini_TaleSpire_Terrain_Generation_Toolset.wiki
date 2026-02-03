@@ -61,7 +61,7 @@ You can pick from a few Branch options:
   - Allows you to select from the last 10 releases, in case a new release caused an issue.
 - Other Branches
   - If there are other branches available on GitHub, like "dev" or perhaps an experimental branch, they will show up on the list.
-  - Use these at your own risk, their may be bugs or incomplete features.
+  - Use these at your own risk, there may be bugs or incomplete features.
 
     ![image](https://github.com/user-attachments/assets/88a4d5ba-a324-4405-878a-6f3659d94951)
 
