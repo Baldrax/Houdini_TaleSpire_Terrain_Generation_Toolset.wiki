@@ -1,7 +1,7 @@
 Work in Progress Node reference
 
 ## Object Nodes
-* **TaleSpire_Terrain** - The main node for managing a terrain project.
+* **[TaleSpire_Terrain](TaleSpire-Terrain-Node)** - The main node for managing a terrain project.
 * **TaleSpire_Object** - Imports a TaleSpire Tile, Prop or Slab for use in the system.
 * **TaleSpire_Biome** - Defines how Objects are used in a specific biome.
 * **[[TaleSpire_Cavern_Helper]]** - Takes a basic floorplan and converts it into a cavern.
