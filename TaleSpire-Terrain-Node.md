@@ -2,6 +2,7 @@ The main node for managing a terrain project, this node contains subnetworks tha
 
 ## Map Setup
 The Map Setup tab is where you configure the base settings for your map and also has controls for the water level and ground height.
+
 <img width="582" height="352" alt="image" src="https://github.com/user-attachments/assets/73fffdeb-6031-46cf-8dd4-1f5a49a14043" />
 
 | Parameter | Description |
