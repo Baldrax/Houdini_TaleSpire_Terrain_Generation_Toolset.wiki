@@ -1,6 +1,6 @@
 #### These Instructions are available in a YouTube Tutorial
 [<img src="https://user-images.githubusercontent.com/100365731/295204108-77d236e7-9074-46d8-a26e-5568ffa5fca2.png">](https://youtu.be/oD1RVZ7TY0M)
-- The video is slightly out of date, after installing Houdini and downloading the toolset it is easier to follow the instructions below, then after installing the toolset and relaunching Houdini you can switch back to the video.
+- The video is slightly out of date, after installing Houdini and downloading the toolset it is easier to follow the instructions under [New Toolset Installations](#new-toolset-installations), then after installing the toolset and relaunching Houdini you can switch back to the video.
 
 ## Houdini
 - Download the latest version of Houdini here: https://www.sidefx.com/download/
