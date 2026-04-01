@@ -32,6 +32,7 @@
     ![image](https://github.com/user-attachments/assets/e6ad5fea-b24c-4fd6-9b99-7c49111eda29)
 
 - Close Houdini and Relaunch it.
+  - If you were watching the YouTube instructions you can continue watching that video at the [3:47](https://www.youtube.com/watch?v=oD1RVZ7TY0M&t=227s) mark.
 - You should be able to create a `TaleSpire_Terrain` node in the `/obj` network editor.
 If you can't, something went wrong, check all the steps.  
 1. Mouse over the blank pane labeled Objects and hit Tab.
